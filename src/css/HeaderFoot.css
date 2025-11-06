@@ -1,0 +1,38 @@
+
+.header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: linear-gradient(#360087, #6d3fc4);
+    height: 200px;
+}
+
+.logo-cont {
+    size: 20px;
+    display: flex;
+    align-items: center;
+}
+
+
+
+a{
+      text-decoration: none;
+}
+.header-item li   {
+    color: rgb(250, 250, 249);
+    list-style: none;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: large;
+    text-decoration: none;
+}
+
+.header-item {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+}
+.header-item li:hover {
+  color: #007bff; 
+}

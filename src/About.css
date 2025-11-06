@@ -1,0 +1,12 @@
+.About{
+    
+    display: flex;
+    justify-content: center;
+    padding: 25px;
+
+}
+
+.About h1{
+    color: aquamarine;
+    font-size: xx-large;
+}
