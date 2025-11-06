@@ -1,0 +1,35 @@
+.FOOTER{
+    background-color: rgb(136, 84, 41);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 150px;
+}
+.div{
+    display: flex;
+    
+    
+}
+.list li{
+    list-style: none;
+    position: center;
+    gap: 50%;
+    padding-left: 150px;
+    text-decoration-color:white ;
+    
+}
+.list {
+    display: flex;
+    justify-content:center ;
+    gap: 20px;
+    align-items: center;
+
+    
+}
+.img{
+    display: flex;
+    justify-content: space-around;
+    width: 50px;
+    height: 51px;
+    
+}

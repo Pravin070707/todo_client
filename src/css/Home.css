@@ -1,6 +1,7 @@
 .home{
     color: brown;
     text-align: center;
+    text-size-adjust: 50px;
 }
 .back{
     aspect-ratio:var(150px)
